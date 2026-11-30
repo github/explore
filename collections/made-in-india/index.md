@@ -54,7 +54,6 @@ items:
  - Pujo-Atlas-Kolkata
  - unopim/unopim
  - aureuserp/aureuserp
- - Latikeshh/coding
 display_name: Made in India
 created_by: mvkaran
 image: made-in-india.png
