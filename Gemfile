@@ -3,11 +3,11 @@ source "https://rubygems.org"
 gem "faraday", "2.15.1"
 gem "faraday-retry", "2.4.0"
 gem "github-pages", "~> 233", group: :jekyll_plugins
-gem "json", "3.1.0"
+gem "json", "3.2.0"
 gem "language_server-protocol", "3.17.0.6"
 gem "nokogiri", "~> 1.19.7"
 gem "rake", "13.4.2"
-gem "rubocop", "1.92.2"
+gem "rubocop", "1.93.0"
 
 group :test do
   gem "fastimage"
