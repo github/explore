@@ -40,7 +40,6 @@ items:
  - olexale/flutter_roadmap
  - TheOdinProject/curriculum
  - Latikeshh/coding
-
 display_name: Learn to Code
 created_by: alysonla
 image: learn-to-code.png
