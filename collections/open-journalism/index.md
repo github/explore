@@ -15,7 +15,6 @@ items:
  - mkiser/WTFJHT
 display_name: Open journalism & Newsroom Innovation
 created_by: benbalter
-Edited by: BobRumbele
 ---
 Discover how modern newsrooms, independent journalists, and data-driven publications are embracing open source to make journalism more transparent, accessible, and impactful.
 
