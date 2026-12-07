@@ -40,6 +40,7 @@ items:
  - super-linter/super-linter
  - stylelint/stylelint
  - agent-sh/agnix
+ - MuslumYilmaz/onpush-census
 display_name: Clean code linters
 created_by: holman
 ---
