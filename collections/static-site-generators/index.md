@@ -7,6 +7,7 @@ items:
  - vuejs/vuepress
  - vercel/next.js
  - getpelican/pelican
+ - hydephp/hyde
  - meta/docusaurus
  - slatedocs/slate
  - nuxt/nuxt
