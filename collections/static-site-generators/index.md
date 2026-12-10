@@ -7,7 +7,6 @@ items:
  - vuejs/vuepress
  - vercel/next.js
  - getpelican/pelican
- - hydephp/hyde
  - meta/docusaurus
  - slatedocs/slate
  - nuxt/nuxt
@@ -32,6 +31,7 @@ items:
  - fuma-nama/fumadocs
  - rochacbruno/marmite
  - quarkiverse/quarkus-roq
+ - hydephp/hyde
 display_name: Static Site Generators
 created_by: jakejarvis
 ---
