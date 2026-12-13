@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="1000002521" src="https://github.com/user-attachments/assets/46ecd545-7a1f-413d-90cd-af8a730f47e9" />
 ---
 items:
  - ohmyzsh/ohmyzsh
