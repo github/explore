@@ -1,5 +1,5 @@
 ---
-aliases: nano-currency, raiblocks
+aliases: nano-currency, raiblocks, xno, nano-cryptocurrency
 created_by: Nano Foundation
 display_name: Nano
 github_url: https://github.com/nanocurrency
