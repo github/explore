@@ -8,11 +8,8 @@ items:
  - pacifiquem/lepper
  - pacifiquem/lin
  - ndungtse/next13-progressbar
- - regisrex/json-base
- - regisrex/string-hunt
  - IVainqueur/auto-push
  - IVainqueur/package-mover
- - MuhireIghor/repo_initiator
   
 display_name: Made in Rwanda
 created_by: FADHILI-Josue
