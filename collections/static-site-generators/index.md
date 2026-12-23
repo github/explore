@@ -31,6 +31,7 @@ items:
  - fuma-nama/fumadocs
  - rochacbruno/marmite
  - quarkiverse/quarkus-roq
+ - hydephp/hyde
 display_name: Static Site Generators
 created_by: jakejarvis
 ---
