@@ -5,6 +5,7 @@ items:
  - hluk/CopyQ
  - TermiT/Flycut
  - Clipy/Clipy
+ - yuzeguitarist/Deck
 display_name: Clipboard Managers
 created_by: SpongeJohnSquareLennon
 image: clipboard-managers.png
