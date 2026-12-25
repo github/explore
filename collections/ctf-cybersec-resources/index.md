@@ -1,7 +1,7 @@
 ---
 items:
  - swisskyrepo/PayloadsAllTheThings
- - vitalysim/Awesome-Hacking-Resources
+ - ntegrals/Awesome-Hacking-Resources
  - danielmiessler/SecLists
  - bettercap/bettercap
  - samratashok/nishang
