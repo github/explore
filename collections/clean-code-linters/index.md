@@ -36,7 +36,7 @@ items:
  - trunk-io/plugins
  - astral-sh/ruff
  - golangci/golangci-lint
- - nicklockwood/SwiftFormat
+ - swiftformat/SwiftFormat
  - super-linter/super-linter
  - stylelint/stylelint
  - agent-sh/agnix
