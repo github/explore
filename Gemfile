@@ -1,11 +1,11 @@
 source "https://rubygems.org"
 
-gem "faraday", "2.16.0"
+gem "faraday", "2.17.0"
 gem "faraday-retry", "2.4.0"
 gem "github-pages", "~> 233", group: :jekyll_plugins
-gem "json", "3.3.0"
+gem "json", "3.3.2"
 gem "language_server-protocol", "3.17.0.6"
-gem "nokogiri", "~> 1.19.7"
+gem "nokogiri", "~> 1.19.8"
 gem "rake", "13.4.2"
 gem "rubocop", "1.93.0"
 
