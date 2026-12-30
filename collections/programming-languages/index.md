@@ -71,6 +71,7 @@ items:
 - julelang/jule
 - kvthweatt/IDEKA
 - SalamLang/Salam
+- lunite-lang/Lunite
 display_name: Programming languages
 created_by: leereilly
 ---
