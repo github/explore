@@ -41,7 +41,7 @@ items:
  - logdyhq/logdy-core
  - ajayyy/SponsorBlock
  - WofWca/jumpcutter
- - mnfst/llm-gateway
+ - mnfst/manifest
  - AhmedOsman101/commit-sage-cli
  - dusan-maintains/oss-maintenance-log
  - ErezShahaf/Lore
